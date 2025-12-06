@@ -1,0 +1,75 @@
+#+title: The Order of Dana
+
+As the hierophant of the Order Of Dana, you are in charge of the equinox ritual.
+You've set up shop at the top of second-tallest hill in the parish, and the clock will strike midnight in three hours and thirty-three minutes.
+However, your bumbling acolyte has forgotten to set up the necessary equipment!
+You don't have much time, so you'll have to improvise the ritual as best you can.
+The sacred texts of the Order specify exactly the requirements for the ritual, as follows:
+
+1) The ritual involves the manipulation of runestones.
+2) Runestones are inscribed with marks of the Three Sisters: oregano, hollyhock, mistletoe.
+3) Runestones hold up to 7 marks, read from left to right.
+4) The Three Sisters progress in rank: oregano begets hollyhock begets mistletoe.
+5) A runestone can, in turn, progress in rank. To do so, the leftmost symbol is progressed once. If that symbol were to be mistletoe, it is regressed down to oregano and the next symbol to the right is progressed in turn.
+6) If the rightmost symbol would be progressed and the rightmost symbol indicates mistletoe, the runestone regresses to seven-times oregano.
+7) The number of progressions from the seven-times oregano runestone is the degree of the runestone.
+8) The goal of the ritual is to gather offerings.
+9) Offerings are given as runestones by acolytes.
+10) The intention of the ritual is knowledge.
+11) At the end of the ritual, a greatly-evolved runestone will record the teachings.
+12) The nature of this evolution depends on sigils inscribed on the earth.
+13) No devotee is aware of the complete pattern of sigils.
+14) Each acolyte brings their sigil and presents their sigil to the practitioner in a preordained order.
+15) The nature of the sigils is an instruction.
+16) The instruction provided by the sigils dictates your action as the conductor of the ritual.
+17) All possible sigils must be accounted for in your preparation.
+18) The instructions provided by the sigils will require equipment to be ready. 
+19) The equipment must be prepared to exact specifications.
+20) The first piece of equipment is a basin for discarding contaminated tuning forks.
+21) A large supply of clean tuning forks must be readily available.
+22) The second piece of equipment is a rotating altar (/in the margins a note is scrawled: LAZY SUSAN/).
+23) On the west side of the rotating altar shall be placed a wooden bowl.
+24) On the east side of the rotating altar shall be placed a stone bowl.
+25) From the second-tallest tree within fifty paces from the ritual site must be slung a textile bag.
+26) Any textile will do.
+27) If less than two trees are available, the ritual has no hope for completion.
+28) A brass weighing-scale with two beveled sides shall be placed near the altar.
+29) A ritual circle, a pentacle, shall be drawn from chalk on the ground.
+30) A wooded bowl must be placed on each point of the pentacle.
+31) Any deviation from this process is an insult to the Order of the worst kind.
+32) A citrine shall be placed near the northernmost point.
+33) All of this equipment must be made ready and available for the purpose of the ritual.
+34) The sigils dictate the manipulation of the ritual.
+35) The practitioner of the ritual must evolve the sigils in order, starting with the first sigil offered by the acolytes and proceeding temporally, and perform the ritual accordingly.
+36) The first sigil, ♈︎︎, the Aries-sigil.
+37) To evolve the first sigil, first consult the runestone in the ritual bowl on the west side of the rotating altar. Consider the degree of that runestone, and identify the acolyte at that position in line. Collect the offering runestone from that acolyte and place it in the bowl on the point of the ritual circle marked by the citrine. Should that acolyte bear no offering runestone, the ritual is a failure and a violation of the Order's principles. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.
+38) The second sigil, ♉︎︎, the Taurus-sigil.
+39) To evolve the second sigil, procure a new runestone and inscribe seven-times oregano. Place this runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.
+40) The third sigil, ♊︎︎, the Gemini-sigil.
+41) To evolve the third sigil, consult the runestone placed in the bowl on the ritual circle at the point directly clockwise from the point indicated by the citrine. If the bowl contains no stone, the ritual is a dire failure and a violation; the practitioner and all acolytes must seek purification immediately. The degree of progression of this runestone indicates an intensification of the evolution of the next sigil. The next sigil should be evolved a number of times equal to the progression of that runestone.
+42) The fourth sigil, ♋︎︎, the Cancer-sigil.
+43) To evolve the fourth sigil, procure a clean tuning fork. Strike the tuning fork three times while walking clockwise around the ritual circle, and then discard it in the unclean tuning fork basin. Consult the runestone placed in the bowl at the point of the ritual circle marked by the citrine. If there is no such runestone, this is a dire violation and there is no hope. Consider the degree of that runestone, and regress the runestone currently held in the eastward bowl of the rotating altar a number of times equal to that degree. If the eastward bowl of the rotating altar is empty, this is a minor violation; even so, the ritual cannot be completed.
+44) The fifth sigil, ♌︎︎, the Leo-sigil.
+45) To evolve the fifth sigil, make an accounting of the number of discarded (unclean) tuning forks in the basin and progress a seven-times oregano runestone an according number of times. Place that runestone atop the left side of the brass scale.
+46) The sixth sigil, ♍︎︎, the Virgo-sigil.
+47) To evolve the sixth sigil, make an accounting of the number of discarded (unclean) tuning forks in the basin and progress a seven-times oregano runestone an according number of times. Place that runestone upside-down in the hanging textile bag. Remove all discarded tuning forks from the basin, as they have now been cleansed and may be reused.
+48) The seventh sigil, ^, representing the heavens.
+49) To evolve the seventh sigil, consider both sides of the brass scale. Identify whichever side is weighted by more runestones, and move the runestop atop that side to atop the less weighted side.
+50) The eighth sigil, ♎︎︎, the Libra-sigil.
+51) To evolve the eighth sigil, consider the brass scales. Remove the runestone atop whichever side is less weighted, unbalancing it further still. If both sides of the scales are unweighted, or if the scales are equally weighted, this is a violation of medium severity. If only one runestone is placed on the scale, that runestone ought to be chosen regardless of the emptiness of the other side. Place that runestone upon the westmost side of the rotating altar.
+52) The ninth sigil, ♏︎︎, the Scorpio-sigil.
+53) To evolve the ninth sigil, consider the runestones atop both sides of the brass scale. If either side of the brass scale is empty, this is a violation of grievous character. Prepare a new seven-times oregano runestone. Account for the degree of the left runestone and also for the degree of the right runestone. To progress rectangularly is to progress a runestone a number of times equal to the degree of another runestone. Progress the new runestone rectangularly according to the degree of left runestone a number of times equal to the degree of the right runestone.
+54) The tenth sigil, ♐︎︎, the Sagittarius-sigil.
+55) To evolve the tenth sigil, procure a new runestone and inscribe seven-times oregano. Onto this runestone, copy the marks from of the runestone in the westward bowl of the rotating altar. If there is no runestone in that bowl, this is a moderately severe violation and you must not despair, although the ritual is unsalvageable. Place this runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.
+56) The eleventh sigil, ♑︎︎, the Capricorn-sigil.
+57) To evolve the tenth sigil, procure a new runestone and inscribe seven-times oregano. Consult the upside-down runestone in the hanging mesh bag. If there is no such runestone, the ritual has experienced catastrophe. Copy the marks from this runestone upon the new runestone, but in a reversed order corresponding to the upside-down reading. Place this new runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.
+58) The twelfth sigil, ♒︎︎, the Aquarius-sigil.
+59) To evolve the twelfth sigil, remove the runestone from the bowl at the point of the ritual circle marked by the citrine, and place the citrine at the next point following a clockwise order. If there is no such runestone, the consequences will be dire. Place that runestone upside-down in the hanging textile bag.
+60) The thirteenth sigil, ♓︎︎, the Pisces-sigil.
+61) To evolve the thirteenth sigil, remove the runestone from the bowl at the point of the ritual circle marked by the citrine, and place the citrine at the next point following a clockwise order. If there is no such runestone, the consequences will be dire. Place that runestone atop the left side of the brass scale.
+62) The fourteenth sigil, ⏚, representing the earth.
+63) To evolve the fourteenth sigil, procure a new runestone and inscribe seven-times oregano. Consult the upside-down runestone in the hanging mesh bag. If there is no such runestone, the ritual is unrecoverable, but only barely so. Copy the marks from this runestone upon the new runestone, but in a reversed order corresponding to the upside-down reading. Place this new runestone atop the right side of the brass scale.
+64) The fifteenth sigil, ©, the Susan-sigil.
+65) To evolve the fifteenth sigil, rotate the rotating altar such that the bowl formerly on the east is now on the west and the bowl formerly on the west is now on the east.
+66) A note on the operation of the scale: if ever the scales are tilted in one or the other direction by such a weight corresponding to more than three runestones, runestones must be discarded from the heavier side until the sides are equal or the ritual will be a grave violation of the Order.
+67) Sigils must be evolved until all acolytes have presented their sigil. The ritual has now been completed, and the culmination of the ritual is contained in the bowl upon the ritual circle on the point marked by the citrine.

@@ -1,0 +1,152 @@
+* idea
+part 1: design an interpreter (WEIRD) according to a very
+detailed spec (maybe with intentions obscured)
+the "input" is a randomly-generated program
+the "answer" is that program's output
+
+part 2: write a (relatively simple) program on this interpreter
+the "input" is a arithmetic expression on some variables
+the "answer" is a program for the VM that computes that expression
+
+instead of saying
+the ADD7 instruction pops an element from the stack
+and adds 7 to it and places the result in register 4
+
+the aleph ritual draws one stone from the ritual pile,
+consults its contents, marks up the contents by 7,
+and places the stone on the furnaceside table
+* the vm
+we want a little stack (maybe with Weird Elements? weird stack instructions? rotating?)
+we want a couple of registers but not too many and not "general purpose"
+ways to do arithmetic
+very simple 1-number input
+very simple 1-number output
+maybe we have branching? idk maybe we don't need this and it's still interesting
+(x + y) * z + w
+** theming
+*** values
+stones engraved with up to 7 symbols
+each symbol can be either lead, mercury, or sulfur
+(it's ternary haha)
+*** registers
+**** A
+a container full of used ritual tuning forks (contaminated)
+(increments by 1 whenever a "tuning" instruction is performed)
+**** B
+bowl on the west side of lazy susan
+(can be swapped with C)
+**** C
+bowl on the east side of lazy susan
+(can be swapped with B)
+**** D
+mesh bag hanging from a tree
+(stones placed here are read upside-down (digits are reversed))
+*** stacks
+**** stack 1
+spills off if unbalanced by more than 3 elements
+left side of brass scale
+**** stack 2
+spills off if unbalanced by more than 3 elements
+right side of brass scale
+**** stack 3
+ritual circle
+ring buffer, stack that rotates when it exceeds certain limit
+items over the limit are placed in one of the registers
+** instruction set
+*** Aries READ
+Read input at index B and push to S3.
+*** Taurus FLUSH
+Place a zero in S3.
+*** Gemini REPEAT
+Read the second element of S3, repeat the next instruction that many times.
+*** Cancer TUNE
+Subtract the first element of S3 from C and increment A.
+*** Leo ACCOUNTFORKS
+Push A to S1.
+*** Virgo CLEANFORKS
+Set D to A, set A to 0.
+*** The Heavens BALANCE
+Move the top element of whichever stack is higher between S1 and S2 to the other side.
+*** Libra UNBALANCE
+Move the top element of whichever nonempty stack is lower between S1 and S2 to B.
+*** Scorpio MIX
+Multiply the top elements of both S1 and S2 and place the result in C.
+*** Sagittarius PUSHB
+Push B to S3.
+*** Capricorn PUSHD
+Push D to S3.
+*** Aquarius POPD
+Pop S3 to D.
+*** Pisces WEIGH1
+Pop from S3 onto S1.
+*** The Earth WEIGHD
+Push D to S2.
+*** Susan SUSAN
+Swap the values of B and C.
+** atlas (moving stuff around)
+*** A -> BC (havoc S1,S2)
+ACCOUNTFORKS moves to S1
+UNBALANCE can move to B
+*** A -> D (havoc A)
+CLEANFORKS
+*** A -> S1,S2
+ACCOUNTFORKS
+*** A -> S3 (havoc S1,S2 and B)
+ACCOUNTFORKS moves to S1
+UNBALANCE can move to B
+PUSHB moves to S3
+*** BC -> A (havoc D)
+CLEANFORKS sets A to 0
+PUSHB moves to S3
+FLUSH moves to second position S3
+REPEAT TUNEC increments A that many times
+*** BC -> D
+PUSHB
+POPD
+*** BC -> S1,S2
+PUSHB
+WEIGH1
+*** BC -> S3
+PUSHB
+*** D -> A
+PUSHD
+FLUSH
+REPEAT TUNEC
+*** D -> BC (havoc S1,S2)
+PUSHD
+WEIGH1
+UNBALANCE
+*** D -> S1,S2
+PUSHD
+WEIGH1
+*** D -> S3
+PUSHD
+*** S1,S2 -> A (havoc B)
+UNBALANCE moves to B
+PUSHB moves to S3
+FLUSH moves to second position S3
+REPEAT TUNEC increments A that many times
+*** S1,S2 -> BC
+UNBALANCE moves to B
+*** S1,S2 -> D
+UNBALANCE moves to B
+PUSHB moves to S3
+POPD moves to D
+*** S1,S2 -> S3
+UNBALANCE moves to B
+PUSHB moves to S3
+*** S3 -> A
+FLUSH
+REPEAT TUNEC
+*** S3 -> BC (havoc S1,S2)
+WEIGH1
+UNBALANCE
+*** S3 -> D
+POPD
+*** S3 -> S1,S2
+WEIGH1
+
+** arithmetic
+you can do addition with REPEAT TUNEC
+you can also do subtraction with REPEAT TUNEC
+you can multiply with MIX

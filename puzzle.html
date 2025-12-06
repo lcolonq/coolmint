@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-12-01 Mon 17:58 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Order of Dana</title>
+<meta name="author" content="LLLL Colonq" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">The Order of Dana</h1>
+<p>
+As the hierophant of the Order Of Dana, you are in charge of the equinox ritual.
+You've set up shop at the top of second-tallest hill in the parish, and the clock will strike midnight in three hours and thirty-three minutes.
+However, your bumbling acolyte has forgotten to set up the necessary equipment!
+You don't have much time, so you'll have to improvise the ritual as best you can.
+The sacred texts of the Order specify exactly the requirements for the ritual, as follows:
+</p>
+
+<ol class="org-ol">
+<li>The ritual involves the manipulation of runestones.</li>
+<li>Runestones are inscribed with marks of the Three Sisters: oregano, hollyhock, mistletoe.</li>
+<li>Runestones hold up to 7 marks, read from left to right.</li>
+<li>The Three Sisters progress in rank: oregano begets hollyhock begets mistletoe.</li>
+<li>A runestone can, in turn, progress in rank. To do so, the leftmost symbol is progressed once. If that symbol were to be mistletoe, it is regressed down to oregano and the next symbol to the right is progressed in turn.</li>
+<li>If the rightmost symbol would be progressed and the rightmost symbol indicates mistletoe, the runestone regresses to seven-times oregano.</li>
+<li>The number of progressions from the seven-times oregano runestone is the degree of the runestone.</li>
+<li>The goal of the ritual is to gather offerings.</li>
+<li>Offerings are given as runestones by acolytes.</li>
+<li>The intention of the ritual is knowledge.</li>
+<li>At the end of the ritual, a greatly-evolved runestone will record the teachings.</li>
+<li>The nature of this evolution depends on sigils inscribed on the earth.</li>
+<li>No devotee is aware of the complete pattern of sigils.</li>
+<li>Each acolyte brings their sigil and presents their sigil to the practitioner in a preordained order.</li>
+<li>The nature of the sigils is an instruction.</li>
+<li>The instruction provided by the sigils dictates your action as the conductor of the ritual.</li>
+<li>All possible sigils must be accounted for in your preparation.</li>
+<li>The instructions provided by the sigils will require equipment to be ready.</li>
+<li>The equipment must be prepared to exact specifications.</li>
+<li>The first piece of equipment is a basin for discarding contaminated tuning forks.</li>
+<li>A large supply of clean tuning forks must be readily available.</li>
+<li>The second piece of equipment is a rotating altar (<i>in the margins a note is scrawled: LAZY SUSAN</i>).</li>
+<li>On the west side of the rotating altar shall be placed a wooden bowl.</li>
+<li>On the east side of the rotating altar shall be placed a stone bowl.</li>
+<li>From the second-tallest tree within fifty paces from the ritual site must be slung a textile bag.</li>
+<li>Any textile will do.</li>
+<li>If less than two trees are available, the ritual has no hope for completion.</li>
+<li>A brass weighing-scale with two beveled sides shall be placed near the altar.</li>
+<li>A ritual circle, a pentacle, shall be drawn from chalk on the ground.</li>
+<li>A wooded bowl must be placed on each point of the pentacle.</li>
+<li>Any deviation from this process is an insult to the Order of the worst kind.</li>
+<li>A citrine shall be placed near the northernmost point.</li>
+<li>All of this equipment must be made ready and available for the purpose of the ritual.</li>
+<li>The sigils dictate the manipulation of the ritual.</li>
+<li>The practitioner of the ritual must evolve the sigils in order, starting with the first sigil offered by the acolytes and proceeding temporally, and perform the ritual accordingly.</li>
+<li>The first sigil, ♈︎︎, the Aries-sigil.</li>
+<li>To evolve the first sigil, first consult the runestone in the ritual bowl on the west side of the rotating altar. Consider the degree of that runestone, and identify the acolyte at that position in line. Collect the offering runestone from that acolyte and place it in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.</li>
+<li>The second sigil, ♉︎︎, the Taurus-sigil.</li>
+<li>To evolve the second sigil, procure a new runestone and inscribe seven-times oregano. Place this runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.</li>
+<li>The third sigil, ♊︎︎, the Gemini-sigil.</li>
+<li>To evolve the third sigil, consult the runestone placed in the bowl on the ritual circle at the point directly clockwise from the point indicated by the citrine. If the bowl contains no stone, the ritual is a dire failure and a violation; the practitioner and all acolytes must seek purification immediately. The degree of progression of this runestone indicates an intensification of the evolution of the next sigil. The next sigil should be evolved a number of times equal to the progression of that runestone.</li>
+<li>The fourth sigil, ♋︎︎, the Cancer-sigil.</li>
+<li>To evolve the fourth sigil, procure a clean tuning fork. Strike the tuning fork three times while walking clockwise around the ritual circle, and then discard it in the unclean tuning fork basin. Consult the runestone placed in the bowl at the point of the ritual circle marked by the citrine. If there is no such runestone, this is a dire violation and there is no hope. Consider the degree of that runestone, and regress the runestone currently held in the eastward bowl of the rotating altar a number of times equal to that degree. If the eastward bowl of the rotating altar is empty, this is a minor violation; even so, the ritual cannot be completed.</li>
+<li>The fifth sigil, ♌︎︎, the Leo-sigil.</li>
+<li>To evolve the fifth sigil, make an accounting of the number of discarded (unclean) tuning forks in the basin and progress a seven-times oregano runestone an according number of times. Place that runestone atop the left side of the brass scale.</li>
+<li>The sixth sigil, ♍︎︎, the Virgo-sigil.</li>
+<li>To evolve the sixth sigil, make an accounting of the number of discarded (unclean) tuning forks in the basin and progress a seven-times oregano runestone an according number of times. Place that runestone upside-down in the hanging textile bag. Remove all discarded tuning forks from the basin, as they have now been cleansed and may be reused.</li>
+<li>The seventh sigil, ^, representing the heavens.</li>
+<li>To evolve the seventh sigil, consider both sides of the brass scale. Identify whichever side is weighted by more runestones, and move the runestop atop that side to atop the less weighted side.</li>
+<li>The eighth sigil, ♎︎︎, the Libra-sigil.</li>
+<li>To evolve the eighth sigil, consider the brass scales. Remove the runestone atop whichever side is less weighted, unbalancing it further still. If both sides of the scales are unweighted, or if the scales are equally weighted, this is a violation of medium severity. If only one runestone is placed on the scale, that runestone ought to be chosen regardless of the emptiness of the other side. Place that runestone upon the westmost side of the rotating altar.</li>
+<li>The ninth sigil, ♏︎︎, the Scorpio-sigil.</li>
+<li>To evolve the ninth sigil, consider the runestones atop both sides of the brass scale. If either side of the brass scale is empty, this is a violation of grievous character. Prepare a new seven-times oregano runestone. Account for the degree of the left runestone and also for the degree of the right runestone. To progress rectangularly is to progress a runestone a number of times equal to the degree of another runestone. Progress the new runestone rectangularly according to the degree of left runestone a number of times equal to the degree of the right runestone.</li>
+<li>The tenth sigil, ♐︎︎, the Sagittarius-sigil.</li>
+<li>To evolve the tenth sigil, procure a new runestone and inscribe seven-times oregano. Onto this runestone, copy the marks from of the runestone in the westward bowl of the rotating altar. If there is no runestone in that bowl, this is a moderately severe violation and you must not despair, although the ritual is unsalvageable. Place this runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.</li>
+<li>The eleventh sigil, ♑︎︎, the Capricorn-sigil.</li>
+<li>To evolve the tenth sigil, procure a new runestone and inscribe seven-times oregano. Consult the upside-down runestone in the hanging mesh bag. If there is no such runestone, the ritual has experienced catastrophe. Copy the marks from this runestone upon the new runestone, but in a reversed order corresponding to the upside-down reading. Place this new runestone in the bowl on the point of the ritual circle marked by the citrine. Empty the bowl first if it contains any other stones. Move the citrine counterclockwise to the next point.</li>
+<li>The twelfth sigil, ♒︎︎, the Aquarius-sigil.</li>
+<li>To evolve the twelfth sigil, remove the runestone from the bowl at the point of the ritual circle marked by the citrine, and place the citrine at the next point following a clockwise order. If there is no such runestone, the consequences will be dire. Place that runestone upside-down in the hanging textile bag.</li>
+<li>The thirteenth sigil, ♓︎︎, the Pisces-sigil.</li>
+<li>To evolve the thirteenth sigil, remove the runestone from the bowl at the point of the ritual circle marked by the citrine, and place the citrine at the next point following a clockwise order. If there is no such runestone, the consequences will be dire. Place that runestone atop the left side of the brass scale.</li>
+<li>The fourteenth sigil, ⏚, representing the earth.</li>
+<li>To evolve the fourteenth sigil, procure a new runestone and inscribe seven-times oregano. Consult the upside-down runestone in the hanging mesh bag. If there is no such runestone, the ritual is unrecoverable, but only barely so. Copy the marks from this runestone upon the new runestone, but in a reversed order corresponding to the upside-down reading. Place this new runestone atop the right side of the brass scale.</li>
+<li>The fifteenth sigil, ©, the Susan-sigil.</li>
+<li>To evolve the fifteenth sigil, rotate the rotating altar such that the bowl formerly on the east is now on the west and the bowl formerly on the west is now on the east.</li>
+<li>A note on the operation of the scale: if ever the scales are tilted in one or the other direction by such a weight corresponding to more than three runestones, runestones must be discarded from the heavier side until the sides are equal or the ritual will be a grave violation of the Order.</li>
+<li>Sigils must be evolved until all acolytes have presented their sigil. The ritual has now been completed, and the culmination of the ritual is contained in the bowl upon the ritual circle on the point marked by the citrine.</li>
+</ol>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: LLLL Colonq</p>
+<p class="date">Created: 2025-12-01 Mon 17:58</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
